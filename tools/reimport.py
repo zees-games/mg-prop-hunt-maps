@@ -59,7 +59,7 @@ def cut_off(mid):
 
 
 def parse_cut_off(out):
-    """`(spots, places)` from a traced bot run. DotGameCheckSuite prints the count only on a FAIL, so a passed
+    """`(spots, places)` from a traced bot run. GSGameCheckSuite prints the count only on a FAIL, so a passed
     check (at most 1 in 50 cut off) gives places 0: not counted."""
     places = re.match(r" — (\d+) of (\d+)", out.split("at most one place in fifty is cut off (a corner behind furniture)", 1)[-1])
     return sorted({(float(a), float(c), k) for a, _b, c, k in CUT.findall(out)}), int(places.group(2)) if places else 0
