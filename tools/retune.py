@@ -18,7 +18,7 @@ import json, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import import_bsp as ib  # noqa: E402
-from dotbsp.exposure import exposure, add_wall_clusters, _prop_boxes  # noqa: E402,F401  (the numpy passes live in dot-map-convert)
+from gsbsp.exposure import exposure, add_wall_clusters, _prop_boxes  # noqa: E402,F401  (the numpy passes live in gs-map-convert)
 
 
 def carve(boxes, x0, z0, x1, z1):

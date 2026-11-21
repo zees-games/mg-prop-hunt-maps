@@ -131,7 +131,7 @@ class Map:
         # Doorways (cut by wall()) and hallways (room(..., hall=True)), for _check_layout.
         self.doors = []
         self.halls = []
-        # dot-props' toys, settled at build (`_settle_toys`).
+        # gs-props' toys, settled at build (`_settle_toys`).
         self.toys = []
 
     # --- Boxes -------------------------------------------------------------
@@ -442,12 +442,12 @@ class Map:
     # --- Toys ----------------------------------------------------------------------
 
     def toy(self, tid, x, z, yaw=0.0, y=0.0, links=None, on=None, near=4.0, group=None):
-        """One of dot-props' toys (a beach ball, a swing, a switch...), placed by id. Settled
+        """One of gs-props' toys (a beach ball, a swing, a switch...), placed by id. Settled
         at build (`_settle_toys`) to the nearest clear, floored spot within `near` metres, so a
         hint in the right part of the map is enough. Returns its index, which a switch's
         `links` names."""
         if tid not in TOYS:
-            raise SystemExit("%s: no toy called %s (dot-props' stock: %s)" % (self.doc["id"], tid, ", ".join(sorted(TOYS))))
+            raise SystemExit("%s: no toy called %s (gs-props' stock: %s)" % (self.doc["id"], tid, ", ".join(sorted(TOYS))))
         t = {"toy": tid, "at": v3(x, y, z)}
         if yaw:
             t["yaw"] = r(yaw)
@@ -1595,7 +1595,7 @@ def woods():
 
 # --- Toys --------------------------------------------------------------------------
 #
-# dot-props' loose toys only (w, d, h, loose): a ball, a barrel, a tyre, pins. A person walks
+# gs-props' loose toys only (w, d, h, loose): a ball, a barrel, a tyre, pins. A person walks
 # through one and pushes it, and a shot down the same ray pushes it and goes on, so a toy is
 # never somewhere to hide behind and never something a hunter pays for hitting. A fixed toy (a
 # swing, a trampoline) would be cover, or a way up to a hiding place the map never had.

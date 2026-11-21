@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Tests for import_bsp.py's terrain detection on a synthetic map (ph_bikinibottom's sea bed is displacement terrain: with no
---terrain every start was over nothing and the import dropped them all). Set DOTBSP_PATH to the dot-map-convert checkout."""
+--terrain every start was over nothing and the import dropped them all). Set GSBSP_PATH to the gs-map-convert checkout."""
 import os, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))

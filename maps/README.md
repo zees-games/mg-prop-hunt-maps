@@ -38,7 +38,7 @@ Every length is metres, every angle degrees, every time seconds. A position is `
 - `kill_y`: anybody below it is out. Put it under anything a player could fall off.
 - `environment`: every field is optional and the values above are the defaults. `fog` is a density; 0.0025 is a light haze over a big outdoor map, and 0.008 already hides everything past forty metres.
   A converted map also carries the author's own: `fog_colour` (r, g, b), `fog_start` and `fog_end` in metres and `fog_max` (the densest it gets, 0 to 1), which replace the density and the default haze when `fog_end` is present; its `ambient` colour tints the shade a quarter of the way.
-- `ambience` and `ambience_indoor`: the sound bed outdoors and under any ceiling, one of dot-audio's stock beds (`amb_wind`, `amb_outdoor`, `amb_night`, `amb_city`, `amb_indoor`, `amb_eerie`, `amb_industrial`, `amb_cave`, `amb_rain`); absent, the game's own per map or `amb_outdoor` and `amb_indoor`.
+- `ambience` and `ambience_indoor`: the sound bed outdoors and under any ceiling, one of gs-audio's stock beds (`amb_wind`, `amb_outdoor`, `amb_night`, `amb_city`, `amb_indoor`, `amb_eerie`, `amb_industrial`, `amb_cave`, `amb_rain`); absent, the game's own per map or `amb_outdoor` and `amb_indoor`.
 
 ## Boxes
 
